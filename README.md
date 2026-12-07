@@ -196,6 +196,11 @@ everything stays on your device and is exchanged only with Google.
 - `tools/make_icon.py` (needs Pillow) draws the icon and fanart.
 - `docs/` is the GitHub Pages site (home page, privacy policy, optional sign-in relay page).
 
+## Support
+
+If GDrive Bridge is useful to you, you can support its development through
+[GitHub Sponsors](https://github.com/sponsors/benmanfield) ❤️
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
